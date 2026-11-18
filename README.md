@@ -10,7 +10,7 @@ Checks out the compiler, builds `in`, runs your `in build` command, and optional
 ```yaml
 jobs:
   ci:
-    uses: tschk/ci-recipes/.github/workflows/inauguration-ci.yml@master
+    uses: softwarecorporation/ci-recipes/.github/workflows/inauguration-ci.yml@master
     with:
       build-command: "in build --path src/main.in"
       test-command: "cargo test"
@@ -23,7 +23,7 @@ jobs:
 ```yaml
 jobs:
   ci:
-    uses: tschk/ci-recipes/.github/workflows/inauguration-ci.yml@master
+    uses: softwarecorporation/ci-recipes/.github/workflows/inauguration-ci.yml@master
     with:
       build-command: "command in build --path src/main.in"
 ```
@@ -33,7 +33,7 @@ jobs:
 ```yaml
 jobs:
   ci:
-    uses: tschk/ci-recipes/.github/workflows/inauguration-ci.yml@master
+    uses: softwarecorporation/ci-recipes/.github/workflows/inauguration-ci.yml@master
     with:
       install-deps: "nasm"
       build-command: |
@@ -49,7 +49,7 @@ jobs:
 ```yaml
 jobs:
   ci:
-    uses: tschk/ci-recipes/.github/workflows/inauguration-ci.yml@master
+    uses: softwarecorporation/ci-recipes/.github/workflows/inauguration-ci.yml@master
     with:
       build-command: |
         command in build --path src/main.in
@@ -64,7 +64,7 @@ jobs:
 ```yaml
 jobs:
   ci:
-    uses: tschk/ci-recipes/.github/workflows/inauguration-ci.yml@master
+    uses: softwarecorporation/ci-recipes/.github/workflows/inauguration-ci.yml@master
     with:
       build-command: "command in build --path src/main.in"
       run-clippy: true
@@ -74,7 +74,7 @@ jobs:
 
 | Input | Default | Description |
 |-------|---------|-------------|
-| `inauguration-repo` | `tschk/inauguration` | GitHub repo with the compiler |
+| `inauguration-repo` | `softwarecorporation/inauguration` | GitHub repo with the compiler |
 | `inauguration-ref` | `master` | Git ref for the compiler |
 | `inauguration-path` | `inauguration` | Checkout path for compiler source |
 | `rust-version` | `stable` | Rust toolchain |
@@ -102,7 +102,7 @@ Generic Rust fmt → clippy → test for non-Inauguration Rust projects.
 ```yaml
 jobs:
   ci:
-    uses: tschk/ci-recipes/.github/workflows/rust-ci.yml@master
+    uses: softwarecorporation/ci-recipes/.github/workflows/rust-ci.yml@master
     with:
       workspace: "."
       features: ""
