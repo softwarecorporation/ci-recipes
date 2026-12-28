@@ -6,7 +6,7 @@ on:
       inauguration-repo:
         description: "GitHub repo with the in compiler"
         required: false
-        default: "tschk/inauguration"
+        default: "softwarecorporation/inauguration"
         type: string
       inauguration-ref:
         description: "Git ref for the compiler"
@@ -57,6 +57,8 @@ env:
 jobs:
   ci:
     name: Inauguration CI
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
